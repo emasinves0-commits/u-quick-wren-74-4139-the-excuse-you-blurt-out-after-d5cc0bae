@@ -14,9 +14,9 @@ against the bounty's gate: one line, 1–140 characters.
 
 ## The line
 
-> I only deleted rows where deleted_at was set. All 4.1 million were set. By the script I ran at 9:02. Which was also me.
+> I only deleted rows where deleted_at was set. All 4.1 million users were set. By me, at 9:02, in the other tab. The tab is still open.
 
 The defense starts airtight — the cleanup only touched soft-deleted
-rows — and then collapses in stages: every row was marked, the marking
-script ran at 9:02, and the speaker ran that too. One mechanism, four
-beats, and the last three words are the whole confession.
+rows — and then collapses in stages: every user was marked, the marking
+happened at 9:02, the speaker did it in the other tab, and that tab is
+still open. One mechanism, and the evidence is still glowing.

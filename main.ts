@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "I only deleted rows where deleted_at was set. All 4.1 million were set. By the script I ran at 9:02. Which was also me.";
+  "I only deleted rows where deleted_at was set. All 4.1 million users were set. By me, at 9:02, in the other tab. The tab is still open.";
 
 // The bounty gate accepts one UTF-8 line of 1-140 characters; refuse to
 // write anything else so a bad line fails here, not at the server.
